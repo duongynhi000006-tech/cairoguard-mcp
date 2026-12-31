@@ -1,0 +1,23 @@
+{
+  "schema": "https://modelcontextprotocol.io/schemas/server-card/2025-11-25",
+  "name": "cairoguard-mcp",
+  "title": "CairoGuard-MCP — Cairo 2.x & Starknet Static Security Analyzer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "ecosystem": "starknet",
+  "endpoint": "https://cairoguard-mcp.pages.dev/mcp",
+  "healthEndpoint": "https://cairoguard-mcp.pages.dev/health",
+  "repository": "https://github.com/duongynhi000006-tech/cairoguard-mcp",
+  "protocolVersion": "2025-03-26",
+  "rulesCount": 16,
+  "tools": [
+    "audit_cairo_contract",
+    "generate_cairo_sarif",
+    "list_cairoguard_rules"
+  ],
+  "privacy": {
+    "outboundNetworkCalls": 0,
+    "codeRetention": "none",
+    "zeroSecrets": true
+  }
+}

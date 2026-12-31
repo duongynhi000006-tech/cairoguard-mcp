@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CairoGuard-MCP — Cairo 2.x &amp; Starknet Static Security Analyzer</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>CairoGuard-MCP v1.0.0</h1>
+  <p class="lead">Zero-dependency MIT static security analyzer, OASIS SARIF 2.1.0 CI linter, and Streamable-HTTP MCP server for Cairo 2.x and Starknet smart contracts.</p>
+  <section class="card">
+    <h2>Live Starknet-Only Endpoints</h2>
+    <ul>
+      <li><strong>Health:</strong> <code>GET https://cairoguard-mcp.pages.dev/health</code></li>
+      <li><strong>Server Card:</strong> <code>GET https://cairoguard-mcp.pages.dev/.well-known/mcp/server-card.json</code></li>
+      <li><strong>MCP JSON-RPC 2.0:</strong> <code>POST https://cairoguard-mcp.pages.dev/mcp</code> (<code>audit_cairo_contract</code>, <code>generate_cairo_sarif</code>, <code>list_cairoguard_rules</code>)</li>
+      <li><strong>Public MIT Repository:</strong> <code>https://github.com/duongynhi000006-tech/cairoguard-mcp</code></li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>16 Starknet &amp; Cairo 2.x Detectors (CG-01..CG-16)</h2>
+    <p>Covers unprotected <code>replace_class_syscall</code> upgrades, missing <code>#[l1_handler]</code> <code>from_address</code> verification, <code>__execute__</code> zero-caller protocol guards, external Dispatcher CEI reentrancy, unvalidated <code>library_call_syscall</code> targets, unsafe <code>felt252</code> narrowing, unvalidated <code>send_message_to_l1_syscall</code> recipients, unbounded storage loops, and deprecated <code>#[external(v0)]</code> entrypoints. Zero external npm dependencies, zero outbound network calls, zero code retention.</p>
+  </section>
+</main>
+</body>
+</html>
